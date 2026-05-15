@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo Ocañero</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Turismo Ocañero</h1>
+
+        <!-- MENU -->
+        <nav>
+            <a href="#descripcion">Descripción</a> |
+            <a href="#actividades">Actividades</a> |
+            <a href="#formulario">Formulario</a>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- SECTION DESCRIPCION -->
+        <section id="descripcion">
+
+            <h2>Descripción del Lugar</h2>
+
+            <p>
+                Ocaña es uno de los municipios más importantes del departamento
+                Norte de Santander. Se caracteriza por su cultura,
+                historia, clima agradable y paisajes naturales.
+            </p>
+
+            <h3>Ubicación</h3>
+
+            <p>
+                Ocaña está ubicada al noroccidente del departamento
+                Norte de Santander, Colombia.
+            </p>
+
+            <h3>Atractivos principales</h3>
+
+            <ul>
+                <li>Complejo Histórico de la Gran Convención</li>
+                <li>Cerro de la Horca</li>
+                <li>Parque Principal 29 de Mayo</li>
+                <li>Santuario Agua de la Virgen</li>
+            </ul>
+
+        </section>
+
+        <!-- IMAGENES -->
+        <section>
+
+            <h2>Galería</h2>
+
+            <img src="https://i.pinimg.com/originals/a8/f5/12/a8f512a9293ae93c9eb29ae67762c634.jpg"
+             alt="Imagen 1"
+             width="300"
+             height="200">
+
+            <img src="https://tse1.mm.bing.net/th/id/OIP.7ewBeV6pWqiAmGsAYR2HDAHaD-?pid=Api&P=0&h=180.jpg"
+     alt="Imagen 2"
+     width="300"
+             height="200">
+
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqWt0PnQkVAJcKK3L6krSSZqEHTv4F9daqtud9WMhA4iM5WyKOBeQ6UMO8PZcSRgPb6B5-RxVTVsMRUc4BeYPSFDy-Pzf2kP19IvjAb0KgymYFCK85_WCZILrcXQD_AgfBpypLzzNNU22W77fPUW7bGVJo0PS1KShLyrWFW-eDVoqRKeYcff83UsuYILI/s800/IMG-20230824-WA0004.jpg"
+            alt="Imagen 3"
+            width="300"
+            height="200">
+            </section>
+
+        <!-- TABLA -->
+        <section id="actividades">
+
+            <h2>Actividades Turísticas</h2>
+
+            <table border="1">
+
+                <tr>
+                    <th>Actividad</th>
+                    <th>Duración</th>
+                    <th>Costo estimado</th>
+                    <th>Recomendación</th>
+                </tr>
+
+                <tr>
+                    <td>Visita histórica</td>
+                    <td>2 horas</td>
+                    <td>$20.000</td>
+                    <td>Llevar cámara</td>
+                </tr>
+
+                <tr>
+                    <td>Recorrido ecológico</td>
+                    <td>3 horas</td>
+                    <td>$35.000</td>
+                    <td>Usar ropa cómoda</td>
+                </tr>
+
+                <tr>
+                    <td>Tour gastronómico</td>
+                    <td>2 horas</td>
+                    <td>$25.000</td>
+                    <td>Probar comida típica</td>
+                </tr>
+
+                <tr>
+                    <td>Visita al parque</td>
+                    <td>1 hora</td>
+                    <td>Gratis</td>
+                    <td>Ir en la tarde</td>
+                </tr>
+
+                <tr>
+                    <td>Caminata al cerro</td>
+                    <td>4 horas</td>
+                    <td>$15.000</td>
+                    <td>Llevar agua</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- VIDEO -->
+        <section>
+
+<section>
+
+    <h2>Video turístico</h2>
+
+<iframe width="560"
+        height="315"
+        src="https://www.youtube.com/embed/DyEn1egKwq0"
+        title="Turismo Ocaña"
+        frameborder="0"
+        allowfullscreen>
+</iframe>
+
+</section>
+        </section>
+
+        <!-- ENLACE EXTERNO -->
+        <section>
+
+            <h2>Más información</h2>
+
+            <a href="https://es.wikipedia.org/wiki/Oca%C3%B1a_(Colombia)"
+               target="_blank">
+               Visitar página oficial de Ocaña
+            </a>
+
+        </section>
+
+        <!-- FORMULARIO -->
+        <section id="formulario">
+
+            <h2>Formulario de visita</h2>
+
+            <form>
+
+                <label>Nombre:</label>
+                <input type="text"
+                       required
+                       minlength="3"
+                       maxlength="30">
+
+                <br><br>
+
+                <label>Correo:</label>
+                <input type="email"
+                       required>
+
+                <br><br>
+
+                <label>Ciudad de origen:</label>
+                <input type="text"
+                       required>
+
+                <br><br>
+
+                <label>Fecha de visita:</label>
+                <input type="date"
+                       required>
+
+                <br><br>
+
+                <label>Número de personas:</label>
+                <input type="number"
+                       min="1"
+                       max="10"
+                       required>
+
+                <br><br>
+
+                <label>Mensaje:</label>
+                <textarea required minlength="10"></textarea>
+
+                <br><br>
+
+                <button type="submit">Enviar</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- ASIDE -->
+    <aside>
+
+        <h3>Recomendaciones</h3>
+
+        <p>
+            Visita Ocaña durante las ferias y festividades
+            para disfrutar mejor su cultura y tradiciones.
+        </p>
+
+    </aside>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            Página creada por Jan Franco Quintero
+        </p>
+
+    </footer>
+
+</body>
+</html>
